@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f8f7f2" />
+    <title>Verify membership | WayForward</title>
+    <link rel="stylesheet" href="/styles.css" />
+    <script src="/verify.js" defer></script>
+  </head>
+  <body class="verify-page">
+    <main class="verify-card">
+      <a class="brand" href="/" aria-label="WayForward home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 42 42" fill="none">
+            <path d="M5 10.5 14.5 31 21 19.5 27.5 31 37 10.5" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+            <path d="M14.5 10.5 21 22l6.5-11.5" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+        </span>
+        <span class="brand-name">way<span>forward</span></span>
+      </a>
+      <p class="section-label"><span>✳</span> &nbsp; MEMBER CHECK</p>
+      <p class="verify-indicator" id="verify-indicator" role="status" aria-live="polite">Checking membership…</p>
+      <h1 id="verify-title">Please wait</h1>
+      <div class="verify-details is-hidden" id="verify-details">
+        <p><span>Member number</span><strong id="verify-number"></strong></p>
+        <p><span>Constituency</span><strong id="verify-constituency"></strong></p>
+        <p><span>Ward</span><strong id="verify-ward"></strong></p>
+      </div>
+      <p class="verify-message" id="verify-message"></p>
+      <a class="verify-home" href="/">WayForward home <span aria-hidden="true">→</span></a>
+    </main>
+  </body>
+</html>
