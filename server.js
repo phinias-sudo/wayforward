@@ -240,11 +240,6 @@ export function createServer(options = {}) {
     database.close();
     throw new Error("APP_ORIGIN must be an HTTPS URL in production.");
   }
-  if (production && !mail) {
-    database.close();
-    throw new Error("SMTP settings are required in production.");
-  }
-
   const getMemberById = database.prepare("SELECT * FROM members WHERE id = ?");
   const getChallenge = database.prepare("SELECT * FROM auth_challenges WHERE id = ?");
   const insertChallenge = database.prepare(`
